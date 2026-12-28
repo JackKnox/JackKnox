@@ -1,5 +1,8 @@
 # Settings: https://github.com/pedrocatalao/github-cool-readme#settings
 user: JackKnox
+
+show: [languages, streaks, weekly] 
+
 count:
   private: true
   orgs: true
